@@ -1,11 +1,10 @@
-README.md
 
 theory/01_theory.ipynb
 theory/02_regret_theory.ipynb
 theory/03_mastering_EE_tradeoff.ipynb
 
-experiments/03_RF_XGB.ipynb
-experiments/04_BHO_XGBoost.ipynb
-experiments/aircraft_damage_dataset_v1
-experiments/aircraft_damage_dataset_v1.tar
+notebooks/03_RF_XGB.ipynb
+notebooks/04_BHO_XGBoost.ipynb
+notebooks/aircraft_damage_dataset_v1
+notebooks/aircraft_damage_dataset_v1.tar
 
